@@ -1,18 +1,12 @@
-import { useContext, useEffect, useState } from "react"
+import { useContext, useEffect } from "react"
 import { _data } from "../../Context/Context"
 
 
-export default function  Spectro ({size}) {
+export default function  Spectro () {
 
     const context = useContext(_data)
-    const [ positionStyle, setPositionStyle ] = useState(null)
 
-    useEffect(() => {
-        
-        size.width > 640 ? setPositionStyle('fixed') : setPositionStyle('absolute')
-    }, [size])
-
-    useEffect(() => {
+     useEffect(() => {
 
         if (context.sourceNode) {
 
@@ -66,12 +60,12 @@ export default function  Spectro ({size}) {
     return(
         <div 
             style={{
-                position: positionStyle,
+                position: 'fixed',
                 top: `0`, 
                 left: '100vw',
                 transform: `rotate(90deg)`,
                 transformOrigin: `top left`,
-                display: positionStyle === 'fixed' ? 'block' : 'none',
+                display: 'block',
             }}
             className="z-0 md:z-20"
         >

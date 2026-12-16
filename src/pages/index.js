@@ -9,9 +9,11 @@ export default function Home() {
   const context = useContext(_data);
   const size = useWindowSize();
 
-  return size.width > 640 ? (
-    <Desktop context={context} size={size} />
-  ):(
-    <Mobile context={context} size={size} />
-  )
+  return <Desktop context={context} size={size} />
+  
+  // return size.width > 640 ? (
+  //   <Desktop context={context} size={size} />
+  // ):(
+  //   <Mobile context={context} size={size} />
+  // )
 }

@@ -10,7 +10,7 @@ import LoadingAnimation from "../Animations/LoadingAnimation";
 
 
 
-export default function Audioplayer ({size}) {
+export default function Audioplayer () {
     
     const context = useContext(_data);
 
@@ -38,10 +38,7 @@ export default function Audioplayer ({size}) {
                     </>)
                 }
             </div>
-            <Spectro size={size} />
-            {/* {
-                size && size.width > 640 && <Volume />
-            } */}
+            <Spectro />
         </>
     )
 }

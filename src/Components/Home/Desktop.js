@@ -1,17 +1,17 @@
 import Burger from "../Hamburger/Hamburger"
 import Audioplayer from "../Audioplayer"
 import Lucky from "../Lucky"
-import PayPal from "../PayPal"
+//import PayPal from "../PayPal"
 import About from "../About"
 
-export default function Desktop({ context, size}) {
+export default function Desktop({ context }) {
     return(
         <>
             <div className="flex items-center  p-[2rem]">
                 <Burger />
                 <div className="mx-4">
                     { context.sourceAudio 
-                        ? <Audioplayer size={size}/> 
+                        ? <Audioplayer /> 
                         : <Lucky />
                     }
                 </div>
