@@ -52,7 +52,7 @@ const kiosk = new Radio(
 const lot = new Radio(
     'lot',
     'Nassau Ave, Brooklyn',
-    'https://cdn.livepeer.com/hls/3612a961j4sy3l7q/index.m3u8?video=false',
+    'https://live-test.thelotradio.com/live/vaudio/index.m3u8',
     'https://www.thelotradio.com/',
     '6',
 )
@@ -60,7 +60,7 @@ const lot = new Radio(
 const nts = new Radio(
     'nts',
     'Live on 1',
-    'https://stream-relay-geo.ntslive.net/stream',
+    'https://streams.radiomast.io/nts1',
     'https://www.nts.live/1',
     '7',
 )
@@ -68,7 +68,7 @@ const nts = new Radio(
 const nts2 = new Radio(
     'nts2',
     'Live on 2',
-    'https://stream-relay-geo.ntslive.net/stream2',
+    'https://streams.radiomast.io/nts2',
     'https://www.nts.live/2',
     '7'
 )
@@ -76,8 +76,8 @@ const nts2 = new Radio(
 const raheem = new Radio(
     'raheem',
     'Triennale di Milano',
-    'https://listen.studioraheem.it/radioraheem_a',
-    'https://www.raheemexperience.com/',
+    'https://radioraheem.out.airtime.pro/radioraheem_b',
+    'https://www.radioraheem.it/',
     '8',
 )
 
@@ -92,7 +92,7 @@ const rinsefr = new Radio(
 const worldwide = new Radio(
     'worldwide',
     'join family',
-    'https://worldwidefm.out.airtime.pro/worldwidefm_a',
+    'https://worldwide-fm.radiocult.fm/stream',
     'https://worldwidefm.net/',
     '10',
 )
@@ -141,7 +141,7 @@ const fondation = new Radio(
 const subtle = new Radio(
     'subtle',
     'broadcasting from hackney, london',
-    'https://subtle.out.airtime.pro/subtle_a?_=1',
+    'https://subtle-radio-dd2656d9.radiocult.fm/stream',
     'https://subtleradio.com/',
     '17',
 )
@@ -171,12 +171,12 @@ const radios = [
     dublab,
     fondation,
     kiosk,
-    /* lot, */
+    lot,
     /*mutants,*/
     nts,
     nts2,
     /*oroko,*/
-    /* raheem, */
+    raheem,
     /* rinsefr, */
     slacks,
     subtle,

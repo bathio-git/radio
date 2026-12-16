@@ -1,4 +1,3 @@
-import axios from 'axios';
 import EditNoteIcon from '@mui/icons-material/EditNote';
 import CheckIcon from '@mui/icons-material/Check';
 import CloseIcon from '@mui/icons-material/Close';
@@ -10,11 +9,14 @@ export default function EditNote({ edit, setEdit, id, title}) {
     const { fetchRecords, setFetchRecords } = useContext(_data);
 
     async function modifyNote() {
-        //console.log(id)
         try {
-        const response = await axios.post('/api/modifyTitle', { id, title });
+        const response = await fetch('/api/modifyTitle', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ id, title })
+        });
         
-            if (response.status === 200) {
+            if (response.ok) {
                 setEdit(!edit)
                 setFetchRecords(fetchRecords + 1)
             }

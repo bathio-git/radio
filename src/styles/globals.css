@@ -1,8 +1,8 @@
+@import "./slider.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-@import "./slider.css";
 
 body {
   background-color: #000;

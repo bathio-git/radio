@@ -1,5 +1,3 @@
-import axios from "axios";
-
 export default async function onDelete(
     recordId,
     records,
@@ -18,13 +16,18 @@ export default async function onDelete(
     const filterOut = arr => arr ? arr.filter(record => record._id !== recordId) : arr;
 
     try {
-        const response = await axios.post('/api/deleteMix', { mixId });
-        if (response.status === 200) {
+        const response = await fetch('/api/deleteMix', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ mixId })
+        });
+        if (response.ok) {
             setFetchRecords(prev => prev + 1);
             setUserRecords(filterOut);
             setAllRecords(filterOut);
         } else {
-            console.error(`Failed to delete mix: ${response.data.error}`);
+            const data = await response.json().catch(() => ({}));
+            console.error(`Failed to delete mix: ${data.error || response.statusText}`);
             setRecords(records); // revert UI if deletion failed
             alert('Failed to delete record');
         }
