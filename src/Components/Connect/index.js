@@ -10,7 +10,7 @@ export default function Connect({hide}) {
             >
                 <LoginOutlinedIcon fontSize="small"/>
                 &nbsp;
-                <p className="text-[#000] lg:text-[#aaa] w-0 lg:w-max ">sign in</p>
+                <p className="text-[#0000] lg:text-[#aaa] w-0 lg:w-max ">sign in</p>
                 
             </span>
         </>

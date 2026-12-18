@@ -1,16 +1,17 @@
 const modalStylesIndex = {
     overlay: {
         position: `relative`,
-        zIndex: `15`,
+        zIndex: `100`,
     },
     content: {
         position: `fixed`,
-        top: '5rem',   
+        top: '7rem',
         border: `none`,
-        background: 'rgba(0,0,0,1)',
+        background: 'rgba(0,0,0,0)',
         overflow: `auto `,
-        WebkitOverflowScrolling: `touch`,
         color: '#aaa',
+        // border: `1px solid #ccc`,
+        maxWidth: `55rem`,
     },
 }
 

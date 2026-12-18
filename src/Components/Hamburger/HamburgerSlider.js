@@ -32,7 +32,7 @@ export default function HamburgerSlider ({
 
 
   return (
-  <div className="p-8">
+  <div className=" sm:p-0 md:p-8">
     <style jsx>{`
       .switch-checkbox {
         height: 0;
@@ -90,16 +90,16 @@ export default function HamburgerSlider ({
       }
     `}</style>
     
-    <div className="flex mb-4">
-      <div className="mt-0 lg:mt-4 flex transparent relative zSlider">
-        <label className="w-[22.5rem] lg:w-[45rem] h-[2.5rem] switch">
+    <div className="flex mb-4 w-full sm:w-[22.5rem]">
+      <div className="mt-0 lg:mt-4 flex transparent relative zSlider w-full sm:w-auto">
+        <label className="w-full sm:w-[22.5rem] lg:w-[45rem] h-[2.5rem] switch">
           <input
             className="switch-checkbox"
             type="checkbox"
             checked={state > 0}
             readOnly
           />
-          <div className={`switch-button w-[7.5rem] lg:w-[15rem] h-[3rem] state-${state}`} />
+          <div className={`switch-button w-1/3 sm:w-[7.5rem] lg:w-[15rem] h-[3rem] state-${state}`} />
           <div className="switch-labels text-[1.25rem]">
             <span 
               onClick={() => handleOptionClick(0)}

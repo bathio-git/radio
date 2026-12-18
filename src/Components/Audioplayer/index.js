@@ -38,7 +38,9 @@ export default function Audioplayer () {
                     </>)
                 }
             </div>
-            <Spectro />
+            <div className="hidden md:block lg:block">
+                <Spectro />
+            </div>
         </>
     )
 }

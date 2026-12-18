@@ -34,6 +34,7 @@ export default function Burger() {
                 htmlOpenClassName="ReactModal__Html--open" 
                 overlayClassName="header__overlay " 
             >
+             
                 {
                     burgerContent === 'streams' &&
                     <Stream
@@ -48,6 +49,7 @@ export default function Burger() {
                         username={burgerUser}
                     />
                 }
+      
             </Modal>
         </>
     )
