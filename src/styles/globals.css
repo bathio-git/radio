@@ -51,19 +51,45 @@ a:hover {
   border: 2px solid #aaa;
 }
 
-.burger{
-  height: 50px;
-  width: 50px;
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center; 
-  border-radius: 50%;
-  font-size: 1rem;
-}
 
 .typewriter {
   animation: pulse 10s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.name-marquee {
+  min-width: 0;
+  max-width: min(45vw, 24rem);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+@media only screen and (max-width: 639px) {
+  .name-marquee {
+    max-width: 25vw;
+  }
+}
+
+.name-marquee__track {
+  display: flex;
+  width: max-content;
+}
+
+.name-marquee__track.is-scrolling {
+  animation: name-marquee-scroll 24s linear infinite;
+}
+
+.name-marquee__group {
+  flex: 0 0 auto;
+  padding-right: 3rem;
+}
+
+@keyframes name-marquee-scroll {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
 }
 
 @keyframes pulse {

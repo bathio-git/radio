@@ -28,7 +28,7 @@ export default function RadioList() {
 
     return (<>
         {radios && radios.map((radio) =>
-            <p className="m-[0.75rem] text-[1.5rem]" key={v4()}>
+            <p className="my-[0.75rem] " key={v4()}>
                 {
                     context.sourceAudio === radio
                     ? <>ø&nbsp;</>

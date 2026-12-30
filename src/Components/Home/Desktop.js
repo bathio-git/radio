@@ -7,14 +7,20 @@ import About from "../About"
 export default function Desktop({ context }) {
     return(
         <>
-            <div className="flex items-center  p-[2rem]">
-                <Burger />
-                <div className="mx-4">
-                    { context.sourceAudio 
-                        ? <Audioplayer /> 
-                        : <Lucky />
-                    }
+            <div className={`grid w-full items-center p-4 md:flex md:p-[2rem] ${context.sourceAudio ? "grid-cols-1" : "grid-cols-[1fr_auto_1fr]"}`}>
+                <div className={`flex min-w-0 max-w-full items-center gap-2 justify-self-start self-center ${context.sourceAudio ? "w-full" : ""}`}>
+                    <Burger />
+                    {context.sourceAudio ? (
+                        <div className="min-w-0 max-w-full flex-1">
+                            <Audioplayer />
+                        </div>
+                    ) : null}
                 </div>
+                {!context.sourceAudio && (
+                    <div className="mx-4 ">
+                        <Lucky />
+                    </div>
+                )}
             </div>
             <p 
                 id='message' 

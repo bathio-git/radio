@@ -67,7 +67,7 @@ export default function  Spectro () {
                 transformOrigin: `top left`,
                 display: 'block',
             }}
-            className="z-0"
+            className="pointer-events-none z-0"
         >
                 <canvas ></canvas>
         </div>

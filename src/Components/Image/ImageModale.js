@@ -24,18 +24,15 @@ export default function ImageModale({ image, classe, edits,  blur, big }) {
                     showMenu ? (
                             <p>&#10005;</p> 
                     ):(
-                        <Image 
-                            src={image} 
-                            width={65} 
-                            height={65} 
-                            alt="image"  
-                            className={`
-                                object-cover rounded-full overflow-hidden mr-3 
-                                ${blur ? ' blur-sm' : ''}
-                                ${big?'w-24 h-24':'w-8 h-8'}
-                            `}  
- 
-                        />
+                        <div className={`mr-3 overflow-hidden rounded-full ${big ? 'h-24 w-24' : 'h-8 w-8'}`}>
+                            <Image
+                                src={image}
+                                width={65}
+                                height={65}
+                                alt="image"
+                                className={`h-full w-full object-cover${blur ? ' blur-sm' : ''}`}
+                            />
+                        </div>
                     )
                 }
             </button>
@@ -56,13 +53,15 @@ export default function ImageModale({ image, classe, edits,  blur, big }) {
                     >
                         &#10005;
                     </button>
-                    <Image
-                        src={image}
-                        width={400}
-                        height={400}
-                        alt="image"
-                        className="object-cover w-[80vw] h-[80vw] md:w-[30rem] md:h-[30rem] rounded-full overflow-hidden mr-3"
-                    />
+                    <div className="h-[80vw] w-[80vw] overflow-hidden rounded-full md:h-[30rem] md:w-[30rem]">
+                        <Image
+                            src={image}
+                            width={400}
+                            height={400}
+                            alt="image"
+                            className="h-full w-full object-cover"
+                        />
+                    </div>
                     {
                         edits &&
                         <button 

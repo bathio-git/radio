@@ -12,6 +12,7 @@ const modalStylesIndex = {
         color: '#aaa',
         // border: `1px solid #ccc`,
         maxWidth: `55rem`,
+        padding: `0`,
     },
 }
 

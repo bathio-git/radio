@@ -6,7 +6,7 @@ export default function Volume() {
   const context = useContext(_data);
   const audio = context.getAudio();
 
-  const [volume, setVolume] = useState(50); // Volume from 0 to 125
+  const [volume, setVolume] = useState(90); // Volume from 0 to 125
   const [isDragging, setIsDragging] = useState(false);
   const [isHovering, setIsHovering] = useState(false);
   const triangleRef = useRef(null);
@@ -76,14 +76,14 @@ export default function Volume() {
   }, []);
 
   return (
-    <div className="flex items-center justify-center bg-black grayscale">
+    <div className="hidden items-center justify-center bg-black grayscale md:flex">
       <div className="relative">
         {/* Triangle Fader */}
         <div
           ref={triangleRef}
           className="border border-gray-500 cursor-pointer relative"
           style={{
-            width: '72px',
+            width: 'clamp(2px, 12vw, 180px)',
             height: '8px',
             border: '3px solid #000',
             background: 'linear-gradient(to right, #00aa00 0%, #228B22 30%, #FFD100 60%, #FFD100 68%, #aa0000 100%)'

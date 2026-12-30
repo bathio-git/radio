@@ -26,7 +26,7 @@ export default function Audioplayer () {
 
     return(
         <>
-            <div className="flex ml-0 lg:ml-[1rem] w-full h-[5rem]  justify-between">
+            <div className="flex min-h-[5rem] w-full min-w-0 max-w-full flex-nowrap items-center justify-evenly gap-0 md:flex-wrap md:justify-start md:gap-4">
                 {/* <VolumeMobile /> */}
                 <Record/>
                 { context.loadingRadio === true
@@ -34,11 +34,11 @@ export default function Audioplayer () {
                     :(<>
                         <Player />
                         <Volume />
-                        <Next  />
+                        <Next/>
                     </>)
                 }
             </div>
-            <div className="hidden md:block lg:block">
+            <div className="hidden md:block ">
                 <Spectro />
             </div>
         </>

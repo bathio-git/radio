@@ -11,7 +11,7 @@ export default function RedButton({ setIsRecording, isRecording }){
 
     return(
         <button 
-            className='mr-4 flex items-center zAudioPlayer '
+            className='flex items-center zAudioPlayer'
             onClick={() => { 
                 if (currentUser === null){
                     setMenu(false);

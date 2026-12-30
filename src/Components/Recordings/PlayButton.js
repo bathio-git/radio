@@ -13,19 +13,23 @@ export default function PlayButton ({record, isPlaying, edits}){
     const context = useContext(_data);
 
     return (
-        <div className="flex w-2/3">
+        <div className="flex w-2/3 min-w-0">
             { edit === false && 
                 <button
-                    className="w-[105%] text-left flex"
+                    className="flex min-w-0 flex-1 items-center text-left"
                     onClick={()=>playAudioStream(record, context, isPlaying)}
                 >
-                    {isPlaying ? (
-                        <PauseCircleOutlineOutlinedIcon  />
-                    ) : (
-                        <PlayCircleFilledWhiteOutlinedIcon />
-                    )}
-                    &nbsp;{ title }
-                    &nbsp;&nbsp;{record.duration}
+                    <span className="shrink-0">
+                        {isPlaying ? (
+                            <PauseCircleOutlineOutlinedIcon />
+                        ) : (
+                            <PlayCircleFilledWhiteOutlinedIcon />
+                        )}
+                    </span>
+                    <span className="ml-1 min-w-0 flex-1 truncate">&nbsp;{title}</span>
+                    <span className="ml-auto shrink-0 whitespace-nowrap">
+                        &nbsp;&nbsp;{record.duration}
+                    </span>
                 </button>
             }
             {
@@ -34,7 +38,7 @@ export default function PlayButton ({record, isPlaying, edits}){
                     <input 
                         type="text" 
                         value={title}
-                        className="textInput2 w-[105%]"
+                        className="textInput2 box-border min-w-0 flex-1"
                         onChange={(e) => setTitle(e.target.value)}
                     />
                 </>

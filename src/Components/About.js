@@ -16,7 +16,6 @@ export default function About() {
     return showMenu === true ? <></> : (
         <>
             <button 
-                className="burger"
                 onClick={ showAbout ? close : open}
                 key="about"
             >

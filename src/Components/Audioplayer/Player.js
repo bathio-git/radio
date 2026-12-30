@@ -38,7 +38,7 @@ export default function Player(){
     }
     
     return (
-        <div className="flex zAudioPlayer" >
+        <div className="flex min-w-0 max-w-full zAudioPlayer" >
             <PlayPause 
                 isPlaying={isPlaying} 
                 playPaused={playPaused} 

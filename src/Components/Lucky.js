@@ -12,7 +12,7 @@ export default function Lucky() {
             ?(
                 <button
                     onClick={() => shuffle({context})}
-                    className="mx-[1rem]"
+                    className="mx-[1rem] h-[5rem] "
                 >
                     fortune cookies
                 </button>

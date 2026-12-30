@@ -27,10 +27,10 @@ export default function EditNote({ edit, setEdit, id, title}) {
     }
 
     return edit ?(
-        <div className='flex ml-16'>
+        <div className='ml-2 flex shrink-0'>
             <button 
                 onClick={ modifyNote }
-                className="cursor-pointer mr-4 "
+                className="mr-2 cursor-pointer"
             >
                 <CheckIcon />
             </button>
